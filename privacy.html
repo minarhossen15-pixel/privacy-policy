@@ -3,42 +3,44 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — Pregnancy Guide</title>
+<title>Privacy Policy — Pregnancy Guide (Minar Labs)</title>
 <style>
   :root{
     --primary:#FF5A7E; --primary-light:#FF9EBB; --bg:#FFF8FA; --card:#FFFFFF;
-    --text-main:#2C3E50; --text-muted:#5D6D7E; --border:#F1E3E8;
+    --text-main:#1E293B; --text-muted:#526071; --border:#F1E3E8;
   }
   *{box-sizing:border-box;}
   body{
     margin:0; padding:0; background:var(--bg);
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    color:var(--text-main); line-height:1.6;
+    color:var(--text-main); line-height:1.65;
   }
-  .wrap{max-width:720px; margin:0 auto; padding:0 20px 60px;}
+  .wrap{max-width:740px; margin:0 auto; padding:0 20px 64px;}
   header{
-    background:linear-gradient(135deg,#2C3E50 0%,#3D5A73 60%,#2980B9 100%);
+    background:linear-gradient(135deg,#1E293B 0%,#334155 55%,#E11D48 100%);
     color:#fff; padding:34px 20px 28px; margin-bottom:22px;
   }
-  header .inner{max-width:720px; margin:0 auto; display:flex; align-items:center; gap:14px;}
+  header .inner{max-width:740px; margin:0 auto; display:flex; align-items:center; gap:14px;}
   header .icon{
-    width:46px; height:46px; border-radius:14px; background:rgba(255,255,255,0.14);
-    border:1px solid rgba(255,255,255,0.25); display:flex; align-items:center; justify-content:center; flex-shrink:0;
+    width:48px; height:48px; border-radius:14px; background:rgba(255,255,255,0.16);
+    border:1px solid rgba(255,255,255,0.28); display:flex; align-items:center; justify-content:center;
+    flex-shrink:0; font-size:1.35rem;
   }
-  header h1{margin:0; font-size:1.5rem; font-weight:800;}
-  header p{margin:4px 0 0; font-size:0.9rem; color:rgba(255,255,255,0.78);}
+  header h1{margin:0; font-size:1.52rem; font-weight:800; letter-spacing:-0.01em;}
+  header p{margin:4px 0 0; font-size:0.89rem; color:rgba(255,255,255,0.85);}
   .banner{
-    background:linear-gradient(135deg,#E8F8F0,#D5F5E3); border:1px solid #A9DFBF;
+    background:linear-gradient(135deg,#ECFDF5,#D1FAE5); border:1px solid #A7F3D0;
     border-radius:16px; padding:18px; margin-bottom:16px; display:flex; gap:14px; align-items:flex-start;
   }
-  .banner .ic{color:#1E8449; flex-shrink:0; margin-top:2px;}
-  .banner h3{margin:0 0 6px; color:#1E8449; font-size:1rem;}
-  .banner p{margin:0; color:#27AE60; font-size:0.92rem; font-weight:500;}
+  .banner .ic{font-size:1.2rem; flex-shrink:0; margin-top:2px;}
+  .banner h3{margin:0 0 5px; color:#065F46; font-size:1rem;}
+  .banner p{margin:0; color:#047857; font-size:0.91rem; font-weight:500;}
   .card{
     background:var(--card); border:1px solid var(--border); border-radius:16px;
-    padding:20px; margin-bottom:14px; box-shadow:0 2px 10px rgba(0,0,0,0.03);
+    padding:20px; margin-bottom:14px; box-shadow:0 2px 10px rgba(15,23,42,0.035);
   }
-  .card.accent{border-left:4px solid #5B8DEF;}
+  .card.accent{border-left:4px solid #3B82F6;}
+  .card.accent-green{border-left:4px solid #10B981;}
   .card.accent2{border-left:4px solid var(--primary);}
   .card h2{
     display:flex; align-items:center; gap:10px; font-size:1.05rem; margin:0 0 12px;
@@ -46,7 +48,7 @@
   }
   .card h2 .ic{
     width:36px; height:36px; border-radius:11px; display:flex; align-items:center; justify-content:center;
-    flex-shrink:0; background:#FFE8EE; color:var(--primary);
+    flex-shrink:0; background:#FFE8EE; color:var(--primary); font-size:1rem;
   }
   .card p{color:var(--text-muted); font-size:0.94rem; margin:0 0 10px;}
   .card p:last-child{margin-bottom:0;}
@@ -54,20 +56,29 @@
   .card ul li{
     color:var(--text-muted); font-size:0.93rem; padding:5px 0 5px 24px; position:relative; font-weight:500;
   }
-  .card ul.x li::before{content:"✕"; position:absolute; left:0; color:#E63946; font-weight:700;}
+  .card ul.x li::before{content:"✕"; position:absolute; left:0; color:#E11D48; font-weight:800;}
   .card ul.ok li::before{content:"•"; position:absolute; left:6px; color:var(--primary); font-weight:900;}
   .infobox{
-    background:#F3F6FF; border:1px solid #D3DEFB; border-radius:12px; padding:14px; margin-top:12px;
+    background:#EFF6FF; border:1px solid #BFDBFE; border-radius:12px; padding:14px; margin-top:12px;
   }
-  .infobox p{color:#2C3E50; margin:0; font-size:0.92rem;}
+  .infobox p{color:#1E3A8A; margin:0; font-size:0.91rem;}
+  .warnbox{
+    background:#FFFBEB; border:1px solid #FDE68A; border-radius:12px; padding:14px; margin-top:10px;
+  }
+  .warnbox p{color:#92400E; margin:0; font-size:0.91rem;}
   .linkline{
     background:#FFF5F7; border:1px solid var(--primary-light); border-radius:12px;
-    padding:12px 14px; margin-top:10px; font-size:0.88rem; color:var(--text-muted);
+    padding:12px 14px; margin-top:10px; font-size:0.89rem; color:var(--text-muted);
+  }
+  code{
+    background:#F1F5F9; padding:2px 6px; border-radius:6px; font-size:0.84rem; color:#0F172A;
   }
   strong{color:var(--text-main);}
-  a{color:var(--primary); text-decoration:none; font-weight:600;}
+  a{color:#E11D48; text-decoration:none; font-weight:600;}
+  a:hover{text-decoration:underline;}
   .contact-box{
-    background:#FAFAFA; border:1px solid var(--border); border-radius:12px; padding:14px; display:flex; gap:10px; align-items:center;
+    background:#F8FAFC; border:1px solid var(--border); border-radius:12px; padding:14px;
+    display:flex; gap:12px; align-items:center; margin-top:12px;
   }
   footer{text-align:center; color:var(--text-muted); font-size:0.82rem; padding:20px 0 10px;}
 </style>
@@ -76,10 +87,10 @@
 
 <header>
   <div class="inner">
-    <div class="icon">🔏</div>
+    <div class="icon">🛡️</div>
     <div>
       <h1>Privacy Policy</h1>
-      <p>Pregnancy Guide App &middot; Effective: June 1, 2026 &middot; Last Updated: October 2026</p>
+      <p>Pregnancy Guide (Minar Labs) &middot; Effective: January 1, 2025 &middot; Last Updated: December 2026</p>
     </div>
   </div>
 </header>
@@ -89,112 +100,131 @@
   <div class="banner">
     <div class="ic">✅</div>
     <div>
-      <h3>Most Of Your Data Stays On Your Device</h3>
-      <p>Your pregnancy tracking, diary, medicines, and weight logs are saved locally and never leave your phone. Only the <strong>optional Community feature</strong> stores a small amount of data securely online, as explained below.</p>
+      <h3>Your Personal Health Data Stays on Your Device</h3>
+      <p>Your pregnancy dates, diary, medicines, weight tracker, kick counter, and doctor notes are saved locally on your phone and never uploaded to our servers. Secure cloud services are used only for the optional <strong>Community</strong> feature, push notifications, and anonymous aggregate usage statistics as explained below.</p>
     </div>
   </div>
 
+  <!-- 1 -->
   <div class="card">
-    <h2><span class="ic">📱</span> 1. Information We Collect</h2>
-    <p>The following data is stored <strong>only on your device</strong> using local storage, and is never uploaded anywhere:</p>
+    <h2><span class="ic">📱</span> 1. Information Stored Locally on Your Device</h2>
+    <p>The following personal and pregnancy-tracking records are stored <strong>exclusively on your device</strong> (localStorage) and are never uploaded to our servers:</p>
     <ul class="ok">
-      <li>Pregnancy start date &amp; due date</li>
-      <li>Diary entries &amp; mood logs</li>
-      <li>Medicine reminder names &amp; times</li>
-      <li>Weight tracking entries</li>
-      <li>Doctor notes &amp; appointments</li>
-      <li>Optional PIN lock preference</li>
+      <li><strong>Pregnancy profile:</strong> LMP / due date, mom &amp; baby nicknames, and selected app language (English, Bengali, or Hindi).</li>
+      <li><strong>Health &amp; daily trackers:</strong> Diary &amp; mood logs, weight tracker, kick counter, contraction timer, and doctor notes.</li>
+      <li><strong>Checklists &amp; reminders:</strong> Pregnancy &amp; hospital bag checklists, medicine reminder times, and daily offline notification schedules.</li>
+      <li><strong>Security &amp; backups:</strong> Optional 4-digit PIN lock preference and manual JSON backup files you choose to export to your own device.</li>
     </ul>
-    <p>If you choose to create a Community account, we additionally collect the information listed in <strong>Section 3</strong> below.</p>
+    <p>All text guides, exercise animations, trackers, and checklists work offline. When you choose to play Audio Book episodes, MP3 audio files stream over HTTPS on demand.</p>
   </div>
 
+  <!-- 2 -->
   <div class="card">
-    <h2><span class="ic">🚫</span> 2. What We Do NOT Do</h2>
+    <h2><span class="ic">🚫</span> 2. What We Never Do</h2>
     <ul class="x">
-      <li>Your pregnancy dates, diary, medicines, weight, and doctor notes never leave your device</li>
-      <li>We do not sell your data to anyone, ever</li>
-      <li>Account sign-in is only needed if you choose to use Community — everything else works without any login</li>
-      <li>We do not track your location</li>
-      <li>We do not access your camera, microphone, or contacts</li>
-      <li>We do not use cookies or third-party analytics trackers</li>
-      <li>We never show your email address to other Community members</li>
+      <li>We <strong>never sell or rent</strong> your personal information to any third party.</li>
+      <li>Your pregnancy dates, diary, medicines, weight logs, and doctor notes never leave your device and are never shared with advertisers.</li>
+      <li>We do <strong>not</strong> request or collect your <strong>precise GPS location</strong>, camera, microphone, or phone contacts.</li>
+      <li>No account or login is required for any tracking tool, guide, or reminder — only the optional Community tab uses sign-in.</li>
+      <li>We never display your email address publicly to other Community members, and neither admins nor moderators can read your private 1-on-1 chats.</li>
     </ul>
   </div>
 
+  <!-- 3 -->
   <div class="card accent">
-    <h2><span class="ic" style="background:#EEF3FF;color:#3F5FD9;">💬</span> 3. Community Feature (Optional)</h2>
-    <p>The <strong>Community</strong> tab lets you connect with other moms — sharing posts, commenting, and sending private messages. It is completely optional and only activates if you choose to sign up or log in.</p>
-    <p><strong>To use Community, we collect:</strong></p>
+    <h2><span class="ic" style="background:#EFF6FF;color:#2563EB;">💬</span> 3. Optional Community Feature, Sign-In &amp; Moderation</h2>
+    <p>The <strong>Community</strong> tab lets expecting mothers share posts, comment, and send private 1-on-1 messages. It is completely optional and only activates if you choose to register via Email/Password or <strong>Google Sign-In</strong>.</p>
+    <p><strong>When you create a Community account, we process:</strong></p>
     <ul class="ok">
-      <li>The display name you choose (shown to other members)</li>
-      <li>Your email address (used only for login — never shown publicly)</li>
-      <li>Posts, comments, replies, and likes you choose to share</li>
-      <li>Private direct messages you send to other members</li>
-      <li>Online / last-active status, shown to people you message</li>
+      <li><strong>Profile &amp; account info:</strong> Your chosen display name (public), email address (for sign-in and account support only; never public), optional avatar, bio, pregnancy week, follow/follower lists, and approximate 2-letter country code synced on login.</li>
+      <li><strong>User-generated content:</strong> Public posts, comments, replies, likes/reactions, content reports, and private direct messages you choose to submit.</li>
+      <li><strong>Status, badges &amp; push tokens:</strong> Online / last-active status, Firebase Cloud Messaging (FCM) device tokens (solely to deliver new message alerts), and admin-assigned public badges (such as Verified ✓, Moderator, Doctor, or VIP).</li>
     </ul>
     <div class="infobox">
-      <p><strong>Where it's stored:</strong> Community data is securely stored using <strong>Google Firebase</strong> (Cloud Firestore &amp; Firebase Authentication), hosted on Google Cloud. Access is restricted by security rules so that only you can edit your profile, and only the two people in a conversation can read their private messages.</p>
+      <p><strong>Secure storage (Google Firebase):</strong> Community data is encrypted in transit (HTTPS/TLS) and stored on <strong>Firebase Authentication &amp; Cloud Firestore</strong> (Google Cloud) under strict server-side security rules. Only you can edit your profile, and private 1-on-1 chats are accessible solely to the two conversation participants.</p>
+    </div>
+    <div class="warnbox">
+      <p><strong>Community moderation &amp; safety:</strong> To keep Community safe, authorized admins and moderators may review reported public posts or comments, remove content that violates community guidelines, or restrict abusive accounts. Please avoid sharing sensitive personal or medical records in public posts.</p>
     </div>
     <div class="linkline">Firebase Privacy &amp; Security: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></div>
-    <p style="margin-top:12px;">Please avoid sharing sensitive personal or medical details in public posts, since anything you post is visible to other Community members.</p>
   </div>
 
+  <!-- 4 -->
+  <div class="card accent-green">
+    <h2><span class="ic" style="background:#ECFDF5;color:#059669;">📊</span> 4. Anonymous Usage &amp; Country Analytics</h2>
+    <p>To understand app stability, language demand (English, Bengali, Hindi), and general regional reach, the app records strictly <strong>anonymous aggregated daily counters</strong> (at most once per device per day) on Cloud Firestore:</p>
+    <ul class="ok">
+      <li><strong>Aggregated counts only:</strong> Total daily active devices, first-time app opens/installs, selected app language (<code>en</code> / <code>bn</code> / <code>hi</code>), platform (Android / Web), and <strong>approximate country code only</strong>.</li>
+      <li><strong>No GPS &amp; no stored IP address:</strong> The approximate 2-letter country code is resolved via privacy-safe country lookup (<code>api.country.is</code> / <code>ipwho.is</code>) or device timezone fallback. We never request GPS/fine location permission and <strong>never store your IP address</strong> in our database.</li>
+      <li><strong>No personal identifiers:</strong> These counters contain no name, email, user ID, or health data, and are never used for cross-app ad tracking.</li>
+    </ul>
+  </div>
+
+  <!-- 5 -->
   <div class="card">
-    <h2><span class="ic">📢</span> 4. Advertising (Google AdMob)</h2>
-    <p>This app uses <strong>Google AdMob</strong> to display advertisements. AdMob may collect non-personal device information (such as device type, OS version, and general ad interaction data) to serve relevant ads. This is governed by Google's Privacy Policy.</p>
+    <h2><span class="ic">🔔</span> 5. Notifications, Push Alerts &amp; Device Permissions</h2>
+    <p>This app uses two kinds of notifications, both fully controllable by you:</p>
+    <ul class="ok">
+      <li><strong>Offline local reminders:</strong> Morning &amp; evening daily pregnancy tips (in English, Bengali, or Hindi) and medicine reminders — generated <strong>100% locally on your device</strong> without sending personal data to any server.</li>
+      <li><strong>Background push notifications (FCM):</strong> Language-based app updates (<code>push_lang_en</code>, <code>push_lang_bn</code>, <code>push_lang_hi</code>) and instant Community direct-message alerts (delivered even when the app is closed) use <strong>Firebase Cloud Messaging (Google)</strong>. To deliver a direct-message alert, the sender's display name, a short preview, and the recipient's FCM token are relayed over HTTPS through our Google Apps Script notification gateway to FCM — never logged for advertising or shared with third-party data brokers.</li>
+      <li><strong>In-app notices &amp; reviews:</strong> Non-personal update banners may appear in your language, and Google Play's official In-App Review prompt may occasionally ask for app feedback.</li>
+    </ul>
+    <p><strong>Android permissions used:</strong> <code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, and <code>SCHEDULE_EXACT_ALARM</code> are used strictly to deliver timely reminders even after device reboot. You can disable notifications anytime in <strong>More → Notifications</strong> or Android System Settings.</p>
+  </div>
+
+  <!-- 6 -->
+  <div class="card">
+    <h2><span class="ic">📢</span> 6. Advertising (Google AdMob)</h2>
+    <p>To keep the app free for everyone, we use <strong>Google AdMob</strong> (banner, interstitial, app-open, and optional rewarded ads). AdMob may collect non-personal device identifiers (such as Android Advertising ID, device model, OS version, and ad interaction data) governed by Google's Privacy Policy.</p>
     <div class="linkline">Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></div>
-    <p style="margin-top:10px;">You may opt out of personalized ads via your device's <strong>Google Settings → Ads → Opt out of Ads Personalization</strong>.</p>
+    <p style="margin-top:10px;">You can opt out of personalized ads or reset your Advertising ID anytime via <strong>Android Settings → Google → Ads</strong>.</p>
   </div>
 
+  <!-- 7 -->
   <div class="card">
-    <h2><span class="ic">🔔</span> 5. Notifications</h2>
-    <p>This app sends two kinds of notifications:</p>
+    <h2><span class="ic">🗑️</span> 7. Data Retention, Backup &amp; Account Deletion</h2>
+    <p>You have full control over both your on-device data and your optional Community account:</p>
     <ul class="ok">
-      <li><strong>Local reminders</strong> (medicine times, daily pregnancy tips) — generated entirely on your device, never touching any server.</li>
-      <li><strong>Push notifications</strong> (app updates, and Community activity such as a new message) — delivered via <strong>Firebase Cloud Messaging (Google)</strong>, which uses a device token solely to deliver the notification to your phone.</li>
-    </ul>
-    <p>You can disable either type at any time from your Android system Settings, or from <strong>More → Notifications</strong> inside the app.</p>
-  </div>
-
-  <div class="card">
-    <h2><span class="ic">🗑️</span> 6. Data Deletion</h2>
-    <p>There are two separate ways to delete your data:</p>
-    <ul class="ok">
-      <li><strong>On-device data</strong> (pregnancy tracker, diary, medicines, weight, notes): go to <strong>App Settings → Reset App</strong>. Uninstalling the app also deletes this permanently.</li>
-      <li><strong>Community account</strong> (profile, posts, messages): go to <strong>Community → Account Settings → Delete Account</strong>. This is separate from resetting the app — simply uninstalling the app will <strong>not</strong> delete your Community data.</li>
+      <li><strong>Delete on-device data:</strong> Go to <strong>App Settings → Reset App</strong> or uninstall the app to permanently remove all local pregnancy records.</li>
+      <li><strong>Delete Community account &amp; cloud data:</strong> Go to <strong>Community → Account Settings → Delete Account</strong> inside the app to permanently delete your profile, email record, posts, badges, FCM push tokens, and account. (Uninstalling the app alone does <strong>not</strong> delete cloud Community accounts.)</li>
+      <li><strong>Web &amp; email deletion requests:</strong> If you cannot access the app, follow our <a href="https://minarhossen15-pixel.github.io/account-deletion-url/" target="_blank" rel="noopener">Account Deletion Guide</a> or email <strong>minarhossin11@gmail.com</strong> from your registered email address — we process deletion requests within <strong>7 business days</strong>.</li>
+      <li><strong>Manual backups:</strong> Exported JSON backup files remain stored on your own device under your sole control.</li>
     </ul>
   </div>
 
+  <!-- 8 -->
   <div class="card accent2">
-    <h2><span class="ic">⚕️</span> 7. Medical Disclaimer</h2>
-    <p>This app is <strong>for informational and educational purposes only</strong>. It is <strong>not</strong> a medical device, not intended to diagnose, treat, cure, or prevent any medical condition, and is <strong>not</strong> a substitute for professional medical advice. Content shared by other users in the Community feature reflects their personal experience only and is not medical advice. Always consult a licensed physician or qualified healthcare provider regarding any health concerns during pregnancy.</p>
+    <h2><span class="ic">⚕️</span> 8. Medical &amp; Health Disclaimer</h2>
+    <p>This app (including all weekly guides, symptom guides, nutrition &amp; exercise guides, audio episodes, newborn care sections, and trackers) is provided <strong>for general informational and educational purposes only</strong>. It is <strong>not</strong> a medical device, does not diagnose, treat, cure, or prevent any medical condition, and is <strong>not</strong> a substitute for professional medical advice. Posts shared in Community (including from verified or badged accounts) reflect personal experiences or general information only. Always consult a licensed OB-GYN, midwife, or pediatrician regarding any health concerns.</p>
   </div>
 
+  <!-- 9 -->
   <div class="card">
-    <h2><span class="ic">👶</span> 8. Children's Privacy</h2>
-    <p>This app, including the Community feature, is designed for use by adults (18+). We do not knowingly collect data from children under the age of 13. If you believe a child has created an account or provided personal information, please contact us immediately so we can remove it.</p>
+    <h2><span class="ic">👶</span> 9. Children's Privacy &amp; Policy Updates</h2>
+    <ul class="ok">
+      <li><strong>Adults (18+):</strong> This app and its Community feature are intended for adult parents and families. We do not knowingly collect personal data from children under 13. If you believe a child submitted personal information, please contact us immediately for prompt removal.</li>
+      <li><strong>Policy updates:</strong> We may update this Privacy Policy as new features are introduced, updating the "Last Updated" date at the top of this page and inside the app. Continued use of the app after changes are posted constitutes acceptance of the revised policy.</li>
+    </ul>
   </div>
 
-  <div class="card">
-    <h2><span class="ic">📄</span> 9. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time — for example, when we add new features like Community. Any changes will be reflected on this page, along with an updated "Last Updated" date above. Continued use of the app after changes are posted constitutes your acceptance of the updated policy.</p>
-  </div>
-
+  <!-- 10 -->
   <div class="card">
     <h2><span class="ic">📧</span> 10. Contact Us</h2>
-    <p>If you have any questions or concerns about this Privacy Policy, or want help deleting your Community account, please contact us at: <strong>minarhossin11@gmail.com</strong></p>
+    <p>If you have any questions about this Privacy Policy, your privacy rights, or account deletion requests, please contact us at: <a href="mailto:minarhossin11@gmail.com">minarhossin11@gmail.com</a></p>
+    <div class="linkline">Account Deletion Page: <a href="https://minarhossen15-pixel.github.io/account-deletion-url/" target="_blank" rel="noopener">minarhossen15-pixel.github.io/account-deletion-url/</a></div>
     <div class="contact-box">
-      <span style="color:var(--primary);">📱</span>
+      <span style="font-size:1.3rem;">📱</span>
       <div>
-        <div style="font-weight:700; font-size:0.92rem;">Pregnancy Guide App</div>
-        <div style="color:var(--text-muted); font-size:0.88rem;">Package: com.minarlabs.pregnancy &middot; Available on Google Play Store</div>
+        <div style="font-weight:700; font-size:0.94rem;">Pregnancy Guide — Minar Labs</div>
+        <div style="color:var(--text-muted); font-size:0.86rem;">Package: com.minarlabs.pregnancy &middot; Available on Google Play Store</div>
       </div>
     </div>
   </div>
 
   <footer>
-    © 2026 Pregnancy Guide. All rights reserved.<br>
-    This policy was last updated in October 2026.
+    © 2026 Pregnancy Guide (Minar Labs). All rights reserved.<br>
+    Educational references aligned with WHO, ACOG, NHS &amp; DGHS guidance.<br>
+    Last updated: December 2026.
   </footer>
 
 </div>
